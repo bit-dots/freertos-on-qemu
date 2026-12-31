@@ -1,7 +1,11 @@
 # FreeRTOS on QEMU
 
+<div align="center">
+
 [![English](https://img.shields.io/badge/lang-English-blue)](README.md)
 [![中文](https://img.shields.io/badge/lang-中文-red)](README_zh.md)
+
+</div>
 
 A FreeRTOS development environment built on QEMU emulation, targeting ARM Cortex-M3 (MPS2-AN385).
 It provides a complete workflow from cross-compilation and building to running and GDB debugging — no real hardware required.
