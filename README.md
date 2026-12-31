@@ -21,6 +21,14 @@ It provides a complete workflow from cross-compilation and building to running a
 - QEMU: `qemu-system-arm` (with `mps2-an385` machine support)
 - (Optional) VS Code + CMake Tools + Cortex-Debug extensions
 
+## Getting the Project
+
+```bash
+# Clone locally (optionally: git clone <url> <dir> to pick a folder name)
+git clone https://github.com/bit-dots/freertos-on-qemu.git
+cd freertos-on-qemu
+```
+
 ## Getting Started
 
 ### Command Line

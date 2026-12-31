@@ -21,6 +21,14 @@
 - QEMU：`qemu-system-arm`（支持 `mps2-an385` 机型）
 - （可选）VS Code + CMake Tools + Cortex-Debug 插件
 
+## 获取项目
+
+```bash
+# 克隆到本地（可用 git clone <url> <dir> 自定义目录名）
+git clone https://github.com/bit-dots/freertos-on-qemu.git
+cd freertos-on-qemu
+```
+
 ## 快速开始
 
 ### 命令行
