@@ -7,6 +7,8 @@
 
 </div>
 
+---
+
 A FreeRTOS development environment built on QEMU emulation, targeting ARM Cortex-M3 (MPS2-AN385).
 It provides a complete workflow from cross-compilation and building to running and GDB debugging — no real hardware required.
 
