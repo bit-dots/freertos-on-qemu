@@ -1,6 +1,7 @@
 # FreeRTOS on QEMU
 
-[English](README.md)
+[![English](https://img.shields.io/badge/lang-English-blue)](README.md)
+[![中文](https://img.shields.io/badge/lang-中文-red)](README_zh.md)
 
 一套基于 QEMU 仿真的 FreeRTOS 开发环境，目标平台为 ARM Cortex-M3（MPS2-AN385）。
 提供从交叉编译、构建、运行到 GDB 调试的完整工作流，无需真实硬件即可构建、运行和调试 FreeRTOS。
